@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: Verdana; background-color: #f4f6ff; color: black;">
+
+<header>
+<h1 style="text-align: center; color: #3f51b5;">TechFront 2024</h1>
+</header>
+
+<nav style="text-align: center; margin: 10px;">
+<a href="#schedule" style="margin-right: 10px;">Schedule</a> |
+<a href="#speakers" style="margin-right: 10px;">Speakers</a> |
+<a href="#register">Register</a>
+</nav>
+
+<section id="schedule">
+<h2 style="color: #3f51b5;">Event Schedule</h2>
+<table border="1" style="margin-top: 10px;">
+<tr>
+<th>Time</th>
+<th>Session</th>
+</tr>
+<tr>
+<td>10:00 AM</td>
+<td>Opening Ceremony</td>
+</tr>
+<tr>
+<td>11:00 AM</td>
+<td>Cybersecurity Trends</td>
+</tr>
+<tr>
+<td>1:00 PM</td>
+<td>Lunch Break</td>
+</tr>
+<tr>
+<td>2:00 PM</td>
+<td>AI and Future Tech</td>
+</tr>
+</table>
+</section>
+
+<section id="speakers">
+<h2 style="color: #3f51b5;">Speakers</h2>
+
+<p><b>John Doe</b> - Cybersecurity Expert</p>
+<img src="" alt="Speaker 1" width="150">
+
+<p><b>Jane Smith</b> - AI Specialist</p>
+<img src="" alt="Speaker 2" width="150">
+
+</section>
+
+<section id="register">
+<h2 style="color: #3f51b5;">Register Now</h2>
+
+<form>
+Name: <input type="text"><br><br>
+Email: <input type="email"><br><br>
+
+Ticket Type:<br>
+<input type="radio" name="ticket"> Basic<br>
+<input type="radio" name="ticket"> Standard<br>
+<input type="radio" name="ticket"> Premium<br><br>
+
+Ticket Availability:<br>
+<p style="border: 1px solid black; width: 120px; text-align: center;">
+60%
+</p><br>
+
+<input type="submit" value="Register">
+</form>
+
+</section>
+
+<section>
+<h2 style="color: #3f51b5;">Event Promo</h2>
+<video width="300" height="200" controls>
+<source src="" type="video/mp4">
+</video>
+</section>
+
+<footer style="text-align: center; margin-top: 10px;">
+<p>TechFront 2024 Conference</p>
+</footer>
+
+</body>
+</html>
